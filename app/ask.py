@@ -26,7 +26,7 @@ def create_chat():
     client = genai.Client(api_key=get_api_key())
     chat = client.chats.create(
         model=MODEL,
-        config={"temperature": 1},
+        config={"temperature": 0},
     )
     return client, chat
 
